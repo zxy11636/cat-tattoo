@@ -1,0 +1,217 @@
+/* ========================================
+   KEYFRAMES
+   ======================================== */
+
+/* Fade In + Slide Up */
+@keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Fade In Only */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  /* Slide In Left */
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  /* Slide In Right */
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  /* Scale In */
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  /* Pulse (для акцентов) */
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+  
+  /* ========================================
+     UTILITY CLASSES
+     ======================================== */
+  
+  .animate {
+    animation-fill-mode: both;
+    animation-timing-function: ease-out;
+  }
+  
+  /* Основные типы анимаций */
+  .animate-fade-up {
+    animation-name: fadeInUp;
+    animation-duration: 0.6s;
+  }
+  
+  .animate-fade {
+    animation-name: fadeIn;
+    animation-duration: 0.5s;
+  }
+  
+  .animate-slide-left {
+    animation-name: slideInLeft;
+    animation-duration: 0.6s;
+  }
+  
+  .animate-slide-right {
+    animation-name: slideInRight;
+    animation-duration: 0.6s;
+  }
+  
+  .animate-scale {
+    animation-name: scaleIn;
+    animation-duration: 0.5s;
+  }
+  
+  /* Задержки для каскадного появления */
+  .delay-100 { animation-delay: 0.1s; }
+  .delay-200 { animation-delay: 0.2s; }
+  .delay-300 { animation-delay: 0.3s; }
+  .delay-400 { animation-delay: 0.4s; }
+  .delay-500 { animation-delay: 0.5s; }
+  .delay-600 { animation-delay: 0.6s; }
+  .delay-700 { animation-delay: 0.7s; }
+  .delay-800 { animation-delay: 0.8s; }
+  
+  /* ========================================
+     ПРИМЕНЕНИЕ К ЭЛЕМЕНТАМ САЙТА
+     ======================================== */
+  
+  /* Хедер */
+  .header__logo img {
+    animation: scaleIn 0.5s ease-out both;
+  }
+  
+  .age-badge {
+    animation: fadeIn 0.4s ease-out 0.2s both;
+  }
+  
+  .nav__link {
+    animation: fadeInUp 0.4s ease-out both;
+  }
+  .nav__link:nth-child(1) { animation-delay: 0.3s; }
+  .nav__link:nth-child(2) { animation-delay: 0.4s; }
+  .nav__link:nth-child(3) { animation-delay: 0.5s; }
+  
+  /* Hero секция */
+  .hero__content {
+    animation: fadeInUp 0.8s ease-out 0.3s both;
+  }
+  
+  /* About секция */
+  .about__title {
+    animation: slideInLeft 0.6s ease-out both;
+  }
+  .about__intro,
+  .about__description,
+  .about__safety {
+    animation: fadeInUp 0.5s ease-out both;
+  }
+  .about__intro { animation-delay: 0.2s; }
+  .about__description { animation-delay: 0.3s; }
+  .about__safety { animation-delay: 0.4s; }
+  
+  .about__feature-item {
+    animation: fadeInUp 0.5s ease-out both;
+  }
+  .about__feature-item:nth-child(1) { animation-delay: 0.5s; }
+  .about__feature-item:nth-child(2) { animation-delay: 0.6s; }
+  .about__feature-item:nth-child(3) { animation-delay: 0.7s; }
+  
+  /* Портфолио */
+  .portfolio__title {
+    animation: fadeIn 0.5s ease-out both;
+  }
+  .carousel__slide {
+    animation: scaleIn 0.4s ease-out both;
+    animation-delay: calc(0.1s * var(--i, 0));
+  }
+  
+  /* Прайс / шаги */
+  .step {
+    animation: fadeInUp 0.5s ease-out both;
+  }
+  .step:nth-child(1) { animation-delay: 0.2s; }
+  .step:nth-child(2) { animation-delay: 0.4s; }
+  .step:nth-child(3) { animation-delay: 0.6s; }
+  
+  /* Прайс-лист */
+  .price-item {
+    animation: slideInRight 0.5s ease-out both;
+  }
+  .price-item:nth-child(1) { animation-delay: 0.1s; }
+  .price-item:nth-child(2) { animation-delay: 0.2s; }
+  .price-item:nth-child(3) { animation-delay: 0.3s; }
+  .price-item:nth-child(4) { animation-delay: 0.4s; }
+  .price-item:nth-child(5) { animation-delay: 0.5s; }
+  
+  /* Контакты */
+  .contact-item {
+    animation: fadeInUp 0.5s ease-out both;
+  }
+  .contact-item:first-child { animation-delay: 0.2s; }
+  .contact-item:last-child { animation-delay: 0.4s; }
+  
+  /* Футер */
+  .footer__item {
+    animation: fadeIn 0.4s ease-out both;
+  }
+  .footer__item:nth-child(1) { animation-delay: 0.1s; }
+  .footer__item:nth-child(2) { animation-delay: 0.2s; }
+  .footer__item:nth-child(3) { animation-delay: 0.3s; }
+  .footer__item:nth-child(4) { animation-delay: 0.4s; }
+  
+  /* Кнопки — интерактив */
+  .btn {
+    transition: all 0.3s ease;
+  }
+  .btn:hover {
+    animation: pulse 0.6s ease;
+  }
+  
+  /* ========================================
+     АДАПТИВ: отключаем анимации при prefers-reduced-motion
+     ======================================== */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
